@@ -26,7 +26,11 @@ class Settings(BaseSettings):
     top_k_results: int = 4
 
     database_path: str = str(BACKEND_DIR / "campuscare.db")
-    cors_origins: str = "http://localhost:3000,http://127.0.0.1:3000"
+    cors_origins: str = (
+        "http://localhost:3000,http://127.0.0.1:3000,"
+        "https://campus-care-ai-oyh4-eight.vercel.app"
+    )
+    cors_origin_regex: str = r"^https://campus-care-ai.*\.vercel\.app$"
 
     support_email: str = "support@campuscare.edu"
     support_phone: str = "+1 (800) 555-0199"
@@ -34,7 +38,11 @@ class Settings(BaseSettings):
 
     @property
     def cors_origin_list(self) -> List[str]:
-        return [origin.strip() for origin in self.cors_origins.split(",") if origin.strip()]
+        return [
+            origin.strip().rstrip("/")
+            for origin in self.cors_origins.split(",")
+            if origin.strip()
+        ]
 
     @property
     def resolved_database_path(self) -> Path:

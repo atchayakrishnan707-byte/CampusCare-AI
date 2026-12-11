@@ -160,3 +160,19 @@ def test_fastapi_endpoints_end_to_end(tmp_path: Path):
     del_res = client.delete(f"/api/chat/history/{session_id}")
     assert del_res.status_code == 200
     assert client.get("/api/chat/sessions").json() == []
+
+    # CORS preflight for Vercel production & preview origins
+    for origin in (
+        "https://campus-care-ai-oyh4-eight.vercel.app",
+        "https://campus-care-ai-git-main-demo.vercel.app",
+    ):
+        preflight = client.options(
+            "/api/health",
+            headers={
+                "Origin": origin,
+                "Access-Control-Request-Method": "GET",
+                "Access-Control-Request-Headers": "content-type",
+            },
+        )
+        assert preflight.status_code == 200
+        assert preflight.headers.get("access-control-allow-origin") == origin
