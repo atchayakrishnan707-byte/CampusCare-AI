@@ -1,0 +1,347 @@
+[
+  {
+    "id": "adm-01",
+    "category": "Admissions and Eligibility",
+    "question": "What are the eligibility criteria for undergraduate (B.Tech / B.Sc / BBA) admissions?",
+    "answer": "Applicants for undergraduate programs must have completed 10+2 (or equivalent) from a recognized board with a minimum aggregate of 60% marks. For B.Tech programs, Physics, Chemistry, and Mathematics are mandatory subjects, and candidates must hold a valid score in the national/state engineering entrance exam or the CampusCare University Entrance Test (CUET-UG). BBA and B.Sc applicants require at least 55% in their qualifying examination.",
+    "keywords": ["undergraduate", "eligibility", "btech", "bsc", "bba", "marks", "entrance exam", "10+2"],
+    "office": "Office of Admissions, Block A, Ground Floor",
+    "contact_email": "admissions@campuscare.edu"
+  },
+  {
+    "id": "adm-02",
+    "category": "Admissions and Eligibility",
+    "question": "What documents are required during admission counseling and enrollment verification?",
+    "answer": "Students must bring original and two self-attested photocopies of: (1) 10th and 12th grade mark sheets and passing certificates, (2) Transfer Certificate (TC) and Migration Certificate, (3) Entrance exam scorecard and admit card, (4) Government-issued photo ID (Aadhaar/Passport), (5) Category or income certificate (if applicable), (6) Six recent passport-size photographs, and (7) Medical fitness certificate.",
+    "keywords": ["documents", "verification", "counseling", "marksheet", "transfer certificate", "migration", "id"],
+    "office": "Office of Admissions, Block A, Ground Floor",
+    "contact_email": "admissions@campuscare.edu"
+  },
+  {
+    "id": "adm-03",
+    "category": "Admissions and Eligibility",
+    "question": "How do I apply for lateral entry or credit transfer from another university?",
+    "answer": "Lateral entry into the second year (3rd semester) of B.Tech is open to Diploma holders in Engineering/Technology with at least 60% aggregate marks or B.Sc graduates with Mathematics. Credit transfer applicants must submit official transcripts, detailed course syllabi, and a No Objection Certificate (NOC) from their previous institution at least 30 days before semester commencement for Equivalence Committee review.",
+    "keywords": ["lateral entry", "credit transfer", "diploma", "noc", "migration", "second year"],
+    "office": "Admissions & Academic Equivalence Cell, Block A-104",
+    "contact_email": "admissions@campuscare.edu"
+  },
+  {
+    "id": "adm-04",
+    "category": "Admissions and Eligibility",
+    "question": "What is the admission cancellation and fee refund policy?",
+    "answer": "If an admitted student withdraws before the official commencement of classes, 100% of the tuition fee is refunded after deducting a nominal processing fee of $25 (or ₹1,000). Withdrawals within 15 days after classes begin qualify for an 80% tuition refund. No tuition refund is issued after 30 days from semester start, though refundable caution deposits are returned in full upon clearance.",
+    "keywords": ["withdrawal", "cancellation", "refund policy", "admission cancel", "caution deposit"],
+    "office": "Office of Admissions & Accounts, Block A",
+    "contact_email": "admissions@campuscare.edu"
+  },
+  {
+    "id": "fee-01",
+    "category": "College Fees and Payments",
+    "question": "What are the accepted payment methods for semester tuition and hostel fees?",
+    "answer": "Fees can be paid online through the Student Portal using Net Banking, Credit/Debit Cards, UPI, or NEFT/RTGS challan. Offline payments are accepted only via Demand Draft (DD) drawn in favor of 'CampusCare University' payable at the main campus bank branch. Cash payments are not accepted at the Accounts counter.",
+    "keywords": ["payment methods", "tuition fee", "upi", "net banking", "demand draft", "neft", "online payment"],
+    "office": "Student Accounts & Finance Office, Admin Block Room 108",
+    "contact_email": "accounts@campuscare.edu"
+  },
+  {
+    "id": "fee-02",
+    "category": "College Fees and Payments",
+    "question": "What is the due date for semester fee payment and what is the late fee penalty?",
+    "answer": "Semester fees must be paid within 15 calendar days from the start of the academic term. A late fine of $5 (or ₹250) per day applies for the first 10 days past the deadline. Beyond 25 days, portal registration and exam hall ticket access are temporarily placed on hold until dues are cleared or an approved installment plan is on file.",
+    "keywords": ["due date", "late fee", "penalty", "fine", "deadline", "hall ticket hold"],
+    "office": "Student Accounts & Finance Office, Admin Block Room 108",
+    "contact_email": "accounts@campuscare.edu"
+  },
+  {
+    "id": "fee-03",
+    "category": "College Fees and Payments",
+    "question": "Can I pay my annual or semester tuition fees in installments?",
+    "answer": "Yes. Students facing financial hardship or awaiting bank education loan disbursement may apply for a two-part installment plan (60% at registration and 40% before mid-semester exams). Submit the Installment Request Form via the Student Portal along with supporting documentation at least 7 days prior to the fee deadline.",
+    "keywords": ["installment", "education loan", "partial payment", "financial hardship", "tuition"],
+    "office": "Student Accounts & Finance Office, Admin Block Room 108",
+    "contact_email": "accounts@campuscare.edu"
+  },
+  {
+    "id": "fee-04",
+    "category": "College Fees and Payments",
+    "question": "How can I download my official fee receipt or request a fee structure letter for an education loan?",
+    "answer": "Official digital fee receipts are generated immediately after online payment and can be downloaded from Student Portal > Finance > Payment History. For bonafide fee structure letters required by banks for education loans, submit a request under Portal > Requests > Loan Fee Letter; it is issued within 2 working days.",
+    "keywords": ["fee receipt", "download receipt", "education loan", "fee structure", "bonafide"],
+    "office": "Student Accounts & Finance Office, Admin Block Room 108",
+    "contact_email": "accounts@campuscare.edu"
+  },
+  {
+    "id": "exm-01",
+    "category": "Examination Schedules and Results",
+    "question": "When are mid-semester and end-semester examination timetables published?",
+    "answer": "Mid-semester exam schedules are published on the Examination Portal and department notice boards at least 21 days before the exam window. End-semester (final) theory and practical timetables are released 30 days prior to commencement. Students should verify their registered course codes on the timetable and report any clashes to the Controller of Examinations within 5 days.",
+    "keywords": ["exam schedule", "timetable", "mid semester", "end semester", "date sheet", "clash"],
+    "office": "Office of the Controller of Examinations, Exam Cell Block B-201",
+    "contact_email": "exams@campuscare.edu"
+  },
+  {
+    "id": "exm-02",
+    "category": "Examination Schedules and Results",
+    "question": "How do I download my exam hall ticket (admit card) and what if it is blocked?",
+    "answer": "Hall tickets become available on the Student Portal 7 days before exams. You must have at least 75% attendance in each registered course and zero pending fee dues to download the admit card. If your hall ticket is blocked due to attendance or fee status, contact your Department HOD (for medical condonation) or Accounts Office immediately.",
+    "keywords": ["hall ticket", "admit card", "blocked", "attendance", "download"],
+    "office": "Office of the Controller of Examinations, Exam Cell Block B-201",
+    "contact_email": "exams@campuscare.edu"
+  },
+  {
+    "id": "exm-03",
+    "category": "Examination Schedules and Results",
+    "question": "When are semester results declared and how can I apply for paper revaluation?",
+    "answer": "End-semester results are typically declared within 25 working days after the last examination date and published on the Student Portal. Students unsatisfied with their grade may apply for photocopy/re-totalling or full revaluation within 10 calendar days of result publication by paying the prescribed revaluation fee online.",
+    "keywords": ["results", "revaluation", "rechecking", "re-totalling", "grades", "marksheet"],
+    "office": "Office of the Controller of Examinations, Exam Cell Block B-201",
+    "contact_email": "exams@campuscare.edu"
+  },
+  {
+    "id": "exm-04",
+    "category": "Examination Schedules and Results",
+    "question": "What is the policy for backlog / supplementary examinations?",
+    "answer": "Students who fail a course or miss an end-semester exam due to approved medical emergency may register for Supplementary/Backlog Examinations held during the winter/summer break or alongside the next corresponding regular semester. A maximum of 4 backlog papers can be attempted in a single supplementary cycle.",
+    "keywords": ["backlog", "supplementary", "arrear", "reappear", "failed course", "makeup exam"],
+    "office": "Office of the Controller of Examinations, Exam Cell Block B-201",
+    "contact_email": "exams@campuscare.edu"
+  },
+  {
+    "id": "aca-01",
+    "category": "Academic Regulations",
+    "question": "What is the minimum attendance requirement to appear in end-semester exams?",
+    "answer": "Students are required to maintain a minimum of 75% attendance in lectures, tutorials, and laboratory sessions combined for each course. A relaxation of up to 10% (down to 65%) may be granted by the Dean of Academics solely on documented medical grounds or official university representation (sports/hackathons), provided supporting certificates are submitted within 7 days of return.",
+    "keywords": ["attendance", "75%", "minimum attendance", "medical leave", "condonation", "detained"],
+    "office": "Office of the Dean of Academics, Admin Block Room 202",
+    "contact_email": "academics@campuscare.edu"
+  },
+  {
+    "id": "aca-02",
+    "category": "Academic Regulations",
+    "question": "How is the CGPA and SGPA grading system calculated?",
+    "answer": "CampusCare University follows a 10-point absolute/relative grading scale: O (10), A+ (9), A (8), B+ (7), B (6), C (5), P (4 - Pass), and F (0 - Fail). SGPA is the credit-weighted average of grade points earned in a semester, while CGPA is the cumulative credit-weighted average across all completed semesters. Minimum passing grade in a course is P (40% overall, with at least 35% in the end-semester exam).",
+    "keywords": ["cgpa", "sgpa", "grading", "grade points", "passing marks", "credits"],
+    "office": "Office of the Dean of Academics, Admin Block Room 202",
+    "contact_email": "academics@campuscare.edu"
+  },
+  {
+    "id": "aca-03",
+    "category": "Academic Regulations",
+    "question": "What is the add/drop policy for elective courses at the start of a semester?",
+    "answer": "Students may add or drop open/professional elective courses during the first 10 working days of the semester through the Academic Registration Portal, subject to seat availability and timetable compatibility. Approval from the Faculty Advisor is required before the add/drop window closes.",
+    "keywords": ["add drop", "elective", "course registration", "faculty advisor", "credits"],
+    "office": "Office of the Dean of Academics, Admin Block Room 202",
+    "contact_email": "academics@campuscare.edu"
+  },
+  {
+    "id": "aca-04",
+    "category": "Academic Regulations",
+    "question": "What are the rules regarding academic integrity and plagiarism?",
+    "answer": "All assignments, lab reports, and theses must be original work. Plagiarism exceeding 15% similarity (excluding properly cited references) or unauthorized use of external aids during exams constitutes academic misconduct. First offenses result in zero credit for the assessment; repeated violations may lead to course failure or suspension by the Disciplinary Committee.",
+    "keywords": ["plagiarism", "academic integrity", "cheating", "misconduct", "disciplinary"],
+    "office": "Academic Integrity & Disciplinary Committee, Admin Block Room 205",
+    "contact_email": "academics@campuscare.edu"
+  },
+  {
+    "id": "hos-01",
+    "category": "Hostel Facilities",
+    "question": "How do students apply for on-campus hostel accommodation and how are rooms allotted?",
+    "answer": "Hostel applications open online immediately after admission confirmation via the Hostel Portal. Rooms (single, twin-sharing, or triple-sharing, AC/Non-AC) are allotted on a first-come, first-served basis, with priority given to outstation first-year students. Allotment letters and mess fee details are emailed 10 days before orientation.",
+    "keywords": ["hostel", "accommodation", "room allotment", "dormitory", "twin sharing", "single room"],
+    "office": "Chief Warden & Hostel Administration Office, Hostel Block H1",
+    "contact_email": "hostel@campuscare.edu"
+  },
+  {
+    "id": "hos-02",
+    "category": "Hostel Facilities",
+    "question": "What are the hostel curfew timings and gate pass rules for leaving campus?",
+    "answer": "Main campus hostel gates close at 10:00 PM on weekdays and 10:30 PM on weekends/holidays. Students wishing to stay out overnight or travel home must apply for an e-Gate Pass on the Hostel App at least 24 hours in advance, which triggers an automated parent/guardian SMS confirmation before Warden approval.",
+    "keywords": ["curfew", "hostel timings", "gate pass", "overnight leave", "warden"],
+    "office": "Chief Warden & Hostel Administration Office, Hostel Block H1",
+    "contact_email": "hostel@campuscare.edu"
+  },
+  {
+    "id": "hos-03",
+    "category": "Hostel Facilities",
+    "question": "What amenities and mess facilities are included in the hostel fee?",
+    "answer": "Hostel fees cover furnished rooms (bed, study desk, chair, wardrobe), 24/7 high-speed campus Wi-Fi, filtered drinking water, housekeeping, laundry room access, solar hot water, backup power, and 4 daily meals (breakfast, lunch, evening snacks, dinner) in the central dining hall. Common rooms include TVs, indoor games, and quiet study lounges.",
+    "keywords": ["mess", "food", "wifi", "laundry", "amenities", "hostel facilities"],
+    "office": "Hostel & Mess Management Office, Hostel Block H1",
+    "contact_email": "hostel@campuscare.edu"
+  },
+  {
+    "id": "hos-04",
+    "category": "Hostel Facilities",
+    "question": "How do I report maintenance issues such as Wi-Fi, plumbing, or electrical faults in my hostel room?",
+    "answer": "Log a maintenance ticket through the CampusCare Portal > Hostel > Maintenance Request specifying your block, room number, and issue category. Urgent electrical or plumbing issues are resolved within 4 hours; routine carpentry or Wi-Fi tickets are addressed within 24 hours.",
+    "keywords": ["maintenance", "repair", "plumbing", "electrical", "wifi issue", "complaint"],
+    "office": "Campus Estate & Hostel Maintenance Desk, Block H1",
+    "contact_email": "hostel@campuscare.edu"
+  },
+  {
+    "id": "lib-01",
+    "category": "Library Services",
+    "question": "What are the Central Library operating hours during regular semesters and exam weeks?",
+    "answer": "During regular academic weeks, the Central Library is open Monday to Saturday from 8:00 AM to 10:00 PM, and Sundays from 10:00 AM to 6:00 PM. During mid-semester and end-semester examination periods, the Reading Hall remains open 24/7 with student ID card access.",
+    "keywords": ["library hours", "timings", "24/7", "reading hall", "sunday", "exam week"],
+    "office": "Central Library Helpdesk, Knowledge Center Building",
+    "contact_email": "library@campuscare.edu"
+  },
+  {
+    "id": "lib-02",
+    "category": "Library Services",
+    "question": "How many books can a student borrow and what is the overdue fine?",
+    "answer": "Undergraduate students can borrow up to 5 books for 14 days, while postgraduate and research scholars may borrow up to 8 books for 30 days. Books can be renewed once online if not reserved by another student. Overdue fines are $0.25 (or ₹10) per book per day after the due date.",
+    "keywords": ["borrow books", "book limit", "overdue fine", "renewal", "loan period"],
+    "office": "Circulation Desk, Central Library Ground Floor",
+    "contact_email": "library@campuscare.edu"
+  },
+  {
+    "id": "lib-03",
+    "category": "Library Services",
+    "question": "How can I access IEEE, Springer, and other e-journals from off-campus?",
+    "answer": "Students and faculty can access subscribed digital databases (IEEE Xplore, SpringerLink, ACM Digital Library, Elsevier ScienceDirect, and JSTOR) from off-campus using the Library Remote Access Portal (OpenAthens/EZproxy) by signing in with their official `@campuscare.edu` email credentials.",
+    "keywords": ["e-journals", "ieee", "springer", "remote access", "digital library", "vpn", "papers"],
+    "office": "Digital Resources Section, Central Library 2nd Floor",
+    "contact_email": "library@campuscare.edu"
+  },
+  {
+    "id": "lib-04",
+    "category": "Library Services",
+    "question": "Can students book group study rooms or request a new book purchase?",
+    "answer": "Yes. Soundproof group study rooms (capacity 4-8 students) can be reserved for up to 2 hours per day via the Library Portal. To recommend a textbook or reference title for purchase, submit the 'Suggest a Book' form on the library website with ISBN details.",
+    "keywords": ["study room", "group study", "book request", "recommend book", "reservation"],
+    "office": "Central Library Helpdesk, Knowledge Center Building",
+    "contact_email": "library@campuscare.edu"
+  },
+  {
+    "id": "trn-01",
+    "category": "Transportation",
+    "question": "How do I register for the college bus service and view bus routes?",
+    "answer": "Day scholars can register for semester bus passes via Student Portal > Transport > Bus Pass Registration. Routes covering 18 major city corridors and pickup points are listed with live GPS tracking in the CampusCare Mobile App. Passes are issued on a semester basis.",
+    "keywords": ["bus", "bus pass", "routes", "pickup", "gps", "day scholar", "transport"],
+    "office": "Transport & Fleet Office, Gate 2 Security Complex",
+    "contact_email": "transport@campuscare.edu"
+  },
+  {
+    "id": "trn-02",
+    "category": "Transportation",
+    "question": "What are the morning and evening college bus timings?",
+    "answer": "Morning buses depart originating stops between 7:00 AM and 7:45 AM to reach campus by 8:40 AM for 9:00 AM classes. Evening return buses depart campus in two slots: 4:15 PM (regular classes) and 5:45 PM (for students attending labs, library, or club activities).",
+    "keywords": ["bus timings", "morning bus", "evening bus", "return slot", "schedule"],
+    "office": "Transport & Fleet Office, Gate 2 Security Complex",
+    "contact_email": "transport@campuscare.edu"
+  },
+  {
+    "id": "trn-03",
+    "category": "Transportation",
+    "question": "Is there an electric shuttle service inside the campus?",
+    "answer": "Yes, free eco-friendly electric campus shuttles operate every 10 minutes between 8:00 AM and 8:00 PM connecting the Main Gate, Academic Blocks A-D, Central Library, Sports Complex, and Hostel Zones.",
+    "keywords": ["shuttle", "campus shuttle", "electric cart", "internal transport", "free"],
+    "office": "Transport & Fleet Office, Gate 2 Security Complex",
+    "contact_email": "transport@campuscare.edu"
+  },
+  {
+    "id": "trn-04",
+    "category": "Transportation",
+    "question": "Can students bring personal two-wheelers or cars onto campus?",
+    "answer": "Day scholars may park registered two-wheelers and cars in the designated Student Parking Zone near Gate 2 after obtaining a semester Parking Sticker from the Security Office (requires valid driver's license, RC, and insurance). Hostel residents are not permitted to keep motorized vehicles on campus.",
+    "keywords": ["parking", "two wheeler", "car", "vehicle", "parking sticker", "hostel vehicle"],
+    "office": "Campus Security & Transport Office, Gate 2",
+    "contact_email": "transport@campuscare.edu"
+  },
+  {
+    "id": "sch-01",
+    "category": "Scholarships",
+    "question": "What merit-based scholarships are offered to incoming and continuing students?",
+    "answer": "CampusCare University offers Merit Scholarships covering 25% to 100% of tuition fees. Incoming students in the top 5% of entrance exam ranks qualify for up to 75% tuition waiver in Year 1. Continuing students maintaining a CGPA of 9.0 or higher with no backlogs and 85%+ attendance are eligible for annual merit renewal.",
+    "keywords": ["merit scholarship", "tuition waiver", "cgpa", "topper", "scholarship renewal"],
+    "office": "Scholarships & Financial Aid Cell, Admin Block Room 112",
+    "contact_email": "scholarships@campuscare.edu"
+  },
+  {
+    "id": "sch-02",
+    "category": "Scholarships",
+    "question": "Are need-based financial aid or means scholarships available?",
+    "answer": "Yes. Under the CampusCare Means-cum-Merit Assistance Scheme, students from families with annual household income below the prescribed threshold (and a minimum CGPA of 7.0) can receive 30% to 50% tuition support. Applications open every August and require income proof and bank statements.",
+    "keywords": ["need based", "financial aid", "income", "means scholarship", "assistance"],
+    "office": "Scholarships & Financial Aid Cell, Admin Block Room 112",
+    "contact_email": "scholarships@campuscare.edu"
+  },
+  {
+    "id": "sch-03",
+    "category": "Scholarships",
+    "question": "Does the college assist with government and external scholarships?",
+    "answer": "Yes. The Scholarships Cell verifies and forwards student applications on the National Scholarship Portal (NSP), state scholarship portals, and corporate CSR fellowships. Students applying for external scholarships must submit their application ID and bonafide certificate request to Room 112 before the portal deadline.",
+    "keywords": ["government scholarship", "nsp", "state scholarship", "external", "csr", "bonafide"],
+    "office": "Scholarships & Financial Aid Cell, Admin Block Room 112",
+    "contact_email": "scholarships@campuscare.edu"
+  },
+  {
+    "id": "sch-04",
+    "category": "Scholarships",
+    "question": "Are there scholarships or fee concessions for sports and cultural achievers?",
+    "answer": "Students who have represented the state or nation in recognized sports tournaments or national cultural competitions may apply for the Sports & Cultural Excellence Waiver (up to 50% tuition concession). Trials and certificate verification are conducted by the Directorate of Student Affairs each July.",
+    "keywords": ["sports scholarship", "cultural", "athletics", "concession", "trials"],
+    "office": "Directorate of Student Affairs & Scholarships Cell, Room 112",
+    "contact_email": "scholarships@campuscare.edu"
+  },
+  {
+    "id": "sch-05",
+    "category": "Scholarships",
+    "question": "How can I apply for a scholarship at CampusCare University?",
+    "answer": "To apply for a scholarship: (1) Log in to the Student Portal and open Financial Aid > Scholarship Applications; (2) Select the eligible scheme (Merit, Means-cum-Merit, Sports/Cultural Waiver, or External/NSP Verification); (3) Upload required supporting documents such as academic transcripts, entrance rank card, family income certificate, or achievement certificates; and (4) Submit the online form before the announced deadline and complete physical document verification at the Scholarships & Financial Aid Cell (Admin Block Room 112). Merit scholarships for incoming students are evaluated automatically during admission counseling.",
+    "keywords": [
+      "apply for scholarship",
+      "scholarship application",
+      "how to apply",
+      "financial aid application",
+      "scholarship form",
+      "scholarship procedure",
+      "physical verification",
+      "document verification",
+      "verification location",
+      "admin block room 112",
+      "scholarships and financial aid cell"
+    ],
+    "office": "Scholarships & Financial Aid Cell, Admin Block Room 112",
+    "contact_email": "scholarships@campuscare.edu"
+  },
+  {
+    "id": "sup-01",
+    "category": "Department and Administrative Support",
+    "question": "How can I obtain a Bonafide Student Certificate, Official Transcript, or Character Certificate?",
+    "answer": "Log in to the Student Portal > Administrative Requests > Certificates, select the certificate type, and upload any required purpose letter. Digital Bonafide Certificates are issued within 24 hours; sealed Official Transcripts and Migration/Character Certificates take 3 to 5 working days for Registrar verification.",
+    "keywords": ["bonafide", "transcript", "character certificate", "registrar", "official document"],
+    "office": "Office of the Registrar, Admin Block Room 102",
+    "contact_email": "registrar@campuscare.edu"
+  },
+  {
+    "id": "sup-02",
+    "category": "Department and Administrative Support",
+    "question": "What should I do if I lose my Student ID card or need to reset my university email password?",
+    "answer": "For a lost ID card, report it immediately on the Student Portal to deactivate campus access and pay the $10 (₹300) replacement fee to receive a new card within 2 working days from the Student Services Center. For `@campuscare.edu` email or portal password resets, use the 'Forgot Password' self-service link or visit the IT Helpdesk in Block C-101.",
+    "keywords": ["lost id card", "student id", "password reset", "email", "it helpdesk"],
+    "office": "IT Helpdesk (Block C-101) & Student Services Center (Room 101)",
+    "contact_email": "support@campuscare.edu"
+  },
+  {
+    "id": "sup-03",
+    "category": "Department and Administrative Support",
+    "question": "How do I contact my Academic Department Head (HOD) or Faculty Advisor for academic advising?",
+    "answer": "Every student is assigned a Faculty Advisor visible on their Student Portal dashboard. Faculty Advisors hold weekly office hours (posted on department doors and the portal). To schedule a meeting with your Department HOD for course petitions, internships, or project approvals, email the respective department office or book a slot via the Advising Calendar.",
+    "keywords": ["hod", "faculty advisor", "department", "advising", "office hours", "internship"],
+    "office": "Respective Academic Department Offices (Blocks A-D)",
+    "contact_email": "support@campuscare.edu"
+  },
+  {
+    "id": "sup-04",
+    "category": "Department and Administrative Support",
+    "question": "Where can students access medical care, counseling, or grievance redressal on campus?",
+    "answer": "The Campus Health Center (near Hostel H2) provides 24/7 first aid, doctor consultations, and ambulance support. Confidential psychological counseling is available Monday-Friday (9 AM - 6 PM) at the Student Wellness Center (Room 115) or via `wellness@campuscare.edu`. Academic or campus grievances can be filed anonymously through the Student Grievance Redressal Portal.",
+    "keywords": ["medical", "health center", "counseling", "wellness", "grievance", "emergency"],
+    "office": "Student Wellness Center (Room 115) & Campus Health Center",
+    "contact_email": "support@campuscare.edu"
+  }
+]

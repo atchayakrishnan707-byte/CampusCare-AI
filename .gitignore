@@ -1,0 +1,30 @@
+# Environment variables
+.env
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Python virtual environments & caches
+venv/
+.venv/
+backend/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# SQLite databases & generated RAG embedding caches
+*.db
+*.sqlite
+*.sqlite3
+backend/app/data/faq_embeddings.json
+
+# Node.js
+node_modules/
+frontend/node_modules/
+frontend/build/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
