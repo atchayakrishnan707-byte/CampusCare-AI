@@ -33,7 +33,7 @@ jobs:
         working-directory: backend
         run: |
           python -m compileall -q app tests
-          pytest -v
+          python -m pytest -v
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
