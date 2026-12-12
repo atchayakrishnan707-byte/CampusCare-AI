@@ -1,3 +1,4 @@
+
 name: CampusCare AI CI/CD Pipeline
 
 on:
@@ -58,18 +59,34 @@ jobs:
   deploy-backend:
     name: Deploy Backend to Render
     needs: ci-checks
-    if: (github.event_name == 'push' && (github.ref == 'refs/heads/master' || github.ref == 'refs/heads/main')) || github.event_name == 'workflow_dispatch'
+    if: >
+      (github.event_name == 'push' &&
+      (github.ref == 'refs/heads/master' ||
+       github.ref == 'refs/heads/main')) ||
+      github.event_name == 'workflow_dispatch'
+
     runs-on: ubuntu-latest
 
     steps:
-      - name: Trigger Render Deploy Hook
+      - name: Verify Render Deploy Hook Secret
         env:
           RENDER_DEPLOY_HOOK: ${{ secrets.RENDER_DEPLOY_HOOK }}
         run: |
           if [ -z "$RENDER_DEPLOY_HOOK" ]; then
-            echo "RENDER_DEPLOY_HOOK secret is not set; skipping Render deploy hook (add it in GitHub Secrets to enable)."
-            exit 0
+            echo "::error::RENDER_DEPLOY_HOOK is missing or empty."
+            echo "Check Settings > Secrets and variables > Actions."
+            exit 1
           fi
 
-          curl -fsS -X POST "$RENDER_DEPLOY_HOOK"
+          echo "Render deployment secret is configured successfully."
+
+      - name: Trigger Render Deploy Hook
+        env:
+          RENDER_DEPLOY_HOOK: ${{ secrets.RENDER_DEPLOY_HOOK }}
+        run: |
+          curl --fail --show-error --silent \
+            --request POST \
+            --max-time 30 \
+            "$RENDER_DEPLOY_HOOK"
+
           echo "Render backend deployment triggered successfully!"
