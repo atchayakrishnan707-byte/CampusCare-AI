@@ -1,0 +1,11 @@
+services:
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        REACT_APP_API_URL: https://campuscare-ai-backend.onrender.com
+    container_name: campuscare-ai-frontend
+    ports:
+      - "3000:80"
+    restart: unless-stopped
